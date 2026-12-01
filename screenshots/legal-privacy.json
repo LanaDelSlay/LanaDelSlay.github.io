@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/legal/privacy",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Privacy — The Lo",
+      "hasCanvas": false,
+      "bodyTextLen": 2508,
+      "bodyTextHash": "8654100f9ba18852b93d04edbc06a2a184228fa473af2da16e565e2b532e9620",
+      "bodyTextPrefix": "The Lo Legal Privacy What this covers This notice describes The ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/legal-privacy.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Privacy — The Lo",
+      "hasCanvas": false,
+      "bodyTextLen": 2508,
+      "bodyTextHash": "8654100f9ba18852b93d04edbc06a2a184228fa473af2da16e565e2b532e9620",
+      "bodyTextPrefix": "The Lo Legal Privacy What this covers This notice describes The ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/legal-privacy-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/legal-privacy.json"
+}

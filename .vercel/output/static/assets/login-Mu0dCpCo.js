@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BOAPZDg1.js";import{a as t}from"./index-DgV_ZJU6.js";var n=e(),r=()=>(0,n.jsx)(t,{to:`/`});export{r as component};

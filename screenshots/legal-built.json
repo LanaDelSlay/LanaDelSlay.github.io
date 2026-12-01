@@ -1,0 +1,43 @@
+{
+  "url": "http://127.0.0.1:8081/legal/terms",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Terms — The Lo",
+      "hasCanvas": false,
+      "bodyTextLen": 1886,
+      "bodyTextHash": "2a9706f0d9da47858e847289a9ca983253169bd58a8a2c438b13388163e561d7",
+      "bodyTextPrefix": "The Lo Legal Terms Using The Lo These terms are the rules for us",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/legal-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Terms — The Lo",
+      "hasCanvas": false,
+      "bodyTextLen": 1886,
+      "bodyTextHash": "2a9706f0d9da47858e847289a9ca983253169bd58a8a2c438b13388163e561d7",
+      "bodyTextPrefix": "The Lo Legal Terms Using The Lo These terms are the rules for us",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/legal-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/legal-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: title changed (\"Privacy — The Lo\" -> \"Terms — The Lo\")",
+    "desktop: body text changed (2508 -> 1886 chars, hash mismatch)",
+    "mobile: title changed (\"Privacy — The Lo\" -> \"Terms — The Lo\")",
+    "mobile: body text changed (2508 -> 1886 chars, hash mismatch)"
+  ]
+}

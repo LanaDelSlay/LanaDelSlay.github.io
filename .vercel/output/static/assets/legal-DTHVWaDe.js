@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BOAPZDg1.js";import{i as t}from"./index-DgV_ZJU6.js";import{n,t as r}from"./holdfast-ui-Cj2pHnaD.js";var i=e();function a(){return(0,i.jsxs)(`div`,{className:`min-h-dvh`,children:[(0,i.jsx)(r,{}),(0,i.jsx)(`main`,{className:`mx-auto w-full max-w-3xl px-5 pb-10`,children:(0,i.jsx)(t,{})}),(0,i.jsx)(n,{})]})}export{a as component};

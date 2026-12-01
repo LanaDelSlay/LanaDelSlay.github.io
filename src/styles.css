@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #12061f;
+  --color-panel: #1b0838;
+  --color-line: #480ca8;
+  --color-paper: #f4f1ff;
+  --color-mist: #c9c2ef;
+  --color-quiet: #560bad;
+  --color-seal: #b754f7;
+  --color-main: #7209b7;
+  --color-leak: #f72585;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Compact Text", system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Compact Display", system-ui, sans-serif;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background:
+      radial-gradient(820px 480px at 0% -8%, #7209b7 0%, transparent 55%),
+      radial-gradient(680px 420px at 100% 0%, #4361ee 0%, transparent 50%),
+      linear-gradient(180deg, #3a0ca3 0%, #12061f 72%);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    letter-spacing: -0.022em;
+    color-scheme: dark;
+    line-height: 1.5;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  h2, h3 {
+    font-weight: 600;
+    letter-spacing: -0.016em;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-seal);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-seal);
+    color: var(--color-ink);
+  }
+}
+
+.reader-root {
+  color-scheme: light;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  min-height: 100dvh;
+}
+
+.reader-secret {
+  position: relative;
+}
+
+html.holdfast-shield .reader-secret {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.reader-watermark {
+  background-image: var(--holdfast-wm);
+  background-repeat: repeat;
+}
+
+.reader-cover {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+html.holdfast-blank .reader-secret {
+  visibility: hidden !important;
+}
+
+html.holdfast-blank .reader-cover {
+  display: flex;
+}
+
+@media print {
+  html.holdfast-shield .reader-secret {
+    display: none !important;
+  }
+  html.holdfast-shield .reader-cover {
+    display: flex !important;
+    position: static;
+    min-height: 100vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

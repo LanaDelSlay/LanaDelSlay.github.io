@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "The Lo",
+      "hasCanvas": false,
+      "bodyTextLen": 1002,
+      "bodyTextHash": "2d3a2006909bd17bd66a1845089128151c185c2082d4037f2e2705e7f5e60e2b",
+      "bodyTextPrefix": "The Lo A private page, once, for one device. The return code is ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/thelo-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "The Lo",
+      "hasCanvas": false,
+      "bodyTextLen": 1002,
+      "bodyTextHash": "2d3a2006909bd17bd66a1845089128151c185c2082d4037f2e2705e7f5e60e2b",
+      "bodyTextPrefix": "The Lo A private page, once, for one device. The return code is ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/thelo-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/thelo-home.json"
+}

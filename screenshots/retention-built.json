@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Holdfast",
+      "hasCanvas": false,
+      "bodyTextLen": 1191,
+      "bodyTextHash": "e44ff5eb4452bec77f0d4f7b1516133a49f840c82ed9640e4b313cc49e78838e",
+      "bodyTextPrefix": "HF Holdfast Sign in HF HOLDFAST A private page, once, for one de",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/retention-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Holdfast",
+      "hasCanvas": false,
+      "bodyTextLen": 1191,
+      "bodyTextHash": "e44ff5eb4452bec77f0d4f7b1516133a49f840c82ed9640e4b313cc49e78838e",
+      "bodyTextPrefix": "HF Holdfast Sign in HF HOLDFAST A private page, once, for one de",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/retention-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/retention-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

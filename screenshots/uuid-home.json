@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Holdfast",
+      "hasCanvas": false,
+      "bodyTextLen": 928,
+      "bodyTextHash": "5586778936d1c92e781d44f668cec314d802090a649be3384c6a575c9f8155c7",
+      "bodyTextPrefix": "HF Holdfast HF HOLDFAST A private page, once, for one device. Th",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/uuid-home.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Holdfast",
+      "hasCanvas": false,
+      "bodyTextLen": 928,
+      "bodyTextHash": "5586778936d1c92e781d44f668cec314d802090a649be3384c6a575c9f8155c7",
+      "bodyTextPrefix": "HF Holdfast HF HOLDFAST A private page, once, for one device. Th",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/uuid-home-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/uuid-home.json"
+}

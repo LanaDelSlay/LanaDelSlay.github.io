@@ -1,0 +1,1 @@
+export{t as notFoundComponent}from"./legal._page-C_m-NhDi.js";
